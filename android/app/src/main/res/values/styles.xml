@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Tecnoelectric" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#facc15</item>
+        <item name="colorOnPrimary">#09090b</item>
+        <item name="android:windowBackground">#09090b</item>
+        <item name="android:statusBarColor">#09090b</item>
+        <item name="android:navigationBarColor">#09090b</item>
+    </style>
+</resources>
